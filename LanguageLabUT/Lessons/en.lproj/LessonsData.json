@@ -1,0 +1,136 @@
+/* 
+  LessonsData.json
+  LanguageLabUT
+
+  Created by ADIL RAMZAN on 12/08/2025.
+  
+*/
+[
+   {
+      "lessonNo":1,
+      "title":"Lesson 1",
+      "Description":"Language Basics",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":2,
+      "title":"Lesson 2",
+      "Description":"Greeting and Introductions",
+      "imageLocation":"Top"
+   },
+   {
+      "lessonNo":3,
+      "title":"Lesson 3",
+      "Description":"Work And School",
+      "imageLocation":"Center"
+   },
+   {
+      "lessonNo":4,
+      "title":"Lesson 4",
+      "Description":"Shopping",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":5,
+      "title":"Lesson 5",
+      "Description":"Travel",
+      "imageLocation":"Center"
+   },
+   {
+      "lessonNo":6,
+      "title":"Lesson 6",
+      "Description":"Present, Past, And Future",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":7,
+      "title":"Lesson 7",
+      "Description":"Friends And Social Life",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":8,
+      "title":"Lesson 8",
+      "Description":"Dining And Vacation",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":9,
+      "title":"Lesson 9",
+      "Description":"Home And Health",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":10,
+      "title":"Lesson 10",
+      "Description":"Life And World",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":11,
+      "title":"Lesson 11",
+      "Description":"Everyday Things",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":12,
+      "title":"Lesson 12",
+      "Description":"Places And Events",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":13,
+      "title":"Lesson 13",
+      "Description":"Tourist Activities And Pleasure",
+      "imageLocation":"Bottom"
+   },
+   {
+      "lessonNo":14,
+      "title":"Lesson 14",
+      "Description":"Professions And Interests",
+      "imageLocation":"Bottom"
+   },
+   
+   {
+      "lessonNo":15,
+      "title":"Lesson 15",
+      "Description":"Around Home and Beyond",
+      "imageLocation":"Bottom"
+   },
+   
+   {
+   "lessonNo": 16,
+   "title": "Lesson 16",
+   "Description": "Style And Health: Wellness Edition",
+   "imageLocation": "Bottom",
+   },
+   
+   {
+   "lessonNo": 17,
+   "title": "Lesson 17",
+   "Description": "Enterprise And Industry",
+   "imageLocation": "Bottom",
+   },
+   
+   {
+   "lessonNo": 18,
+   "title": "Lesson 18",
+   "Description": "Creative Inquiry: Exploring Art And Academia",
+   "imageLocation": "Bottom",
+   },
+   
+   {
+   "lessonNo": 19,
+   "title": "Lesson 19",
+   "Description": "Managing Crisis And Emergencies",
+   "imageLocation": "Bottom"
+   },
+   
+   {
+   "lessonNo": 20,
+   "title": "Lesson 20",
+   "Description": "Close Ties And Social Networks",
+   "imageLocation": "Bottom",
+   }
+   
+]
